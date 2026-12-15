@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "For one ground point the family containing only the empty set is a valid example of size half the powerset.",
+      "clause": "source-result",
+      "conclusion": "The first conjunct gives the doubled size bound and the second proves both exact attainment and the higher arity union property.",
+      "definitions": "The Lean family counts each subset once and the witness is the powerset after removing the designated point.",
+      "dependencies": "Complementing each set transfers the bound to the intersecting-family cardinality inequality. The powerset cardinality gives exact attainment.",
+      "hypotheses": "Each pair of chosen sets misses a point. The construction uses positive size and a designated point in the finite ground set.",
+      "nonvacuity": "In every positive dimension the fixed-point-omitting powerset gives a witness with exactly one of each complementary pair.",
+      "quantifiers": "All positive ground-set sizes and all two-wise union families are quantified, with a separate fixed-point construction for every arity at least two.",
+      "scope_and_credit": "Page one credits Erdős, Ko and Rado for complementary pairs and states the fixed-point construction.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "9b70cc2f25ebf4233024f05d576ac190b3ea7039a299387a446f6c0bb3557507",
+  "repository": "lean4human/L4H-20261215-013600-8DB7-HalfUnionBoundAndSharpness",
+  "reviewer_operation": "site-review-tGyOnwO1_o0DiAFjNSq2Y1t_TUc1QINzLKsDYGEfjoU",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I checked the complete claim at Section 1, equation (1.2) and the fixed-point-omitting sharpness example, page 1 against the frozen source and its definitions. Complementary pairs give the upper bound. The fixed-point-omitting family proves the exact attaining claim at every allowed arity.",
+  "source_digest": "73757fcad5e53c76574553ea5b85f1a3ec55c3bfffb9421ed73d4938b24deee7",
+  "target_id": "proposition"
+}
