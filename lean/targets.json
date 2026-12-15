@@ -9,5 +9,37 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-013600-8DB7-HalfUnionBoundAndSharpness",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "71959a854d758fa32c3eddd24e8ff0ee4d759e0b33cfb077aef9c424e4a864d9",
+      "source": {
+        "revision": "6d75e649a228ceeb86311a59ddc71d71c9955708",
+        "path": "README.md",
+        "sha256": "73757fcad5e53c76574553ea5b85f1a3ec55c3bfffb9421ed73d4938b24deee7",
+        "authors": [
+          "Paul Erdős",
+          "Chao Ko",
+          "Richard Rado",
+          "Peter Frankl",
+          "Jian Wang"
+        ],
+        "locator": "Section 1, equation (1.2) and the fixed-point-omitting sharpness example, page 1",
+        "prior_credit": "Erdős, Ko and Rado supplied the complementary-pair bound. Frankl and Wang state the sharpness example and its persistence at higher arities."
+      },
+      "reading": {
+        "en": {
+          "statement": "On a nonempty ground set a two-wise union family contains at most half of all subsets. The family of subsets omitting one fixed point attains half and has the union property at every arity of at least two.",
+          "title": "The half-size bound for two-wise union families",
+          "value": "This result isolates a step in the finite union family argument so its hypotheses and conclusion can be checked independently."
+        },
+        "zh": {
+          "statement": "非空全集上的二重并集族至多包含一半的子集。省去一个固定点得到的幂集恰好达到一半，且适用于任意至少为二的元数。",
+          "title": "二重并集族的半数大小界",
+          "value": "此命题独立列出有限并集族论证中使用的条件和结论，便于核验。"
+        }
+      }
+    }
+  }
 }
