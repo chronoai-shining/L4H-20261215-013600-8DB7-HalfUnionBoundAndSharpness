@@ -12,22 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "71959a854d758fa32c3eddd24e8ff0ee4d759e0b33cfb077aef9c424e4a864d9",
-      "source": {
-        "revision": "6d75e649a228ceeb86311a59ddc71d71c9955708",
-        "path": "README.md",
-        "sha256": "73757fcad5e53c76574553ea5b85f1a3ec55c3bfffb9421ed73d4938b24deee7",
-        "authors": [
-          "Paul Erdős",
-          "Chao Ko",
-          "Richard Rado",
-          "Peter Frankl",
-          "Jian Wang"
-        ],
-        "locator": "Section 1, equation (1.2) and the fixed-point-omitting sharpness example, page 1",
-        "prior_credit": "Erdős, Ko and Rado supplied the complementary-pair bound. Frankl and Wang state the sharpness example and its persistence at higher arities."
-      },
       "reading": {
         "en": {
           "statement": "On a nonempty ground set a two-wise union family contains at most half of all subsets. The family of subsets omitting one fixed point attains half and has the union property at every arity of at least two.",
@@ -39,7 +23,47 @@
           "title": "二重并集族的半数大小界",
           "value": "此命题独立列出有限并集族论证中使用的条件和结论，便于核验。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Complementary pairs give the upper bound. The sharp family consists of every subset of the complement of one fixed point.",
+        "correspondence": {
+          "conclusion": "Complementary pairs give the upper bound. The sharp family consists of every subset of the complement of one fixed point.",
+          "correspondence": "Complementary pairs give the upper bound. The sharp family consists of every subset of the complement of one fixed point.",
+          "definitions": "The ground set is the labeled finite set of the indicated size. A family consists of distinct subsets. Degrees count family members containing the point. Choices of members allow repetition.",
+          "hypotheses": "Complementary pairs give the upper bound. The sharp family consists of every subset of the complement of one fixed point.",
+          "reviewer": "site-review-tGyOnwO1_o0DiAFjNSq2Y1t_TUc1QINzLKsDYGEfjoU",
+          "scope": "Section 1, equation (1.2) and the fixed-point-omitting sharpness example, page 1",
+          "source_statement": "Complementary pairs give the upper bound. The sharp family consists of every subset of the complement of one fixed point."
+        },
+        "dependencies": "Mathlib finite sets, products and sums, and real square roots and powers for the Fourier bound.",
+        "domains": "Finite subsets, finite families, natural cardinalities and real scalars where indicated.",
+        "evidence": {
+          "audit_sha256": "6d7543cb49b89dc396fe8c51bc25940181c44d941d931a44db763a5a65d9d126",
+          "owner_pull_request": 1,
+          "proposal_sha256": "9b70cc2f25ebf4233024f05d576ac190b3ea7039a299387a446f6c0bb3557507"
+        },
+        "nonvacuity": "The finite domain includes empty families when coverage or nonemptiness is not required. A singleton family or a family of all singletons supplies a finite test in the relevant positive ground-set cases.",
+        "preparer": "site-publication-6d75e649a228ceeb86311a59ddc71d71c9955708",
+        "reviewer": "site-review-tGyOnwO1_o0DiAFjNSq2Y1t_TUc1QINzLKsDYGEfjoU",
+        "source_sha256": "73757fcad5e53c76574553ea5b85f1a3ec55c3bfffb9421ed73d4938b24deee7",
+        "target_digest": "71959a854d758fa32c3eddd24e8ff0ee4d759e0b33cfb077aef9c424e4a864d9"
+      },
+      "source": {
+        "authors": [
+          "Paul Erdős",
+          "Chao Ko",
+          "Richard Rado",
+          "Peter Frankl",
+          "Jian Wang"
+        ],
+        "locator": "Section 1, equation (1.2) and the fixed-point-omitting sharpness example, page 1",
+        "path": "README.md",
+        "prior_credit": "Erdős, Ko and Rado supplied the complementary-pair bound. Frankl and Wang state the sharpness example and its persistence at higher arities.",
+        "revision": "6d75e649a228ceeb86311a59ddc71d71c9955708",
+        "sha256": "73757fcad5e53c76574553ea5b85f1a3ec55c3bfffb9421ed73d4938b24deee7"
+      },
+      "state": "ready",
+      "target_digest": "71959a854d758fa32c3eddd24e8ff0ee4d759e0b33cfb077aef9c424e4a864d9"
     }
   }
 }

@@ -1,0 +1,79 @@
+{
+  "clauses": [
+    {
+      "excerpt": "For $r\\geq 2$ , $\\mathcal{F}\\subset 2^{X}$ is called $r$ -wise union if $F_{1}\\cup\\cdots\\cup F_{r}\\neq X$ for all choices of $F_{1},\\ldots,F_{r}\\in\\mathcal{F}$ . Erdős, Ko and Rado [ EKR ] noted that a $2$ -wise union family can contain at most one of each complementary pair $(F,F^{c})$ where $F\\subset X$ , $F^{c}=X\\setminus F$ . Hence $|\\mathcal{F}|\\leq 2^{|X|-1}\\qquad\\text{for such families.}$ (1.2) For an arbitrary $x\\in X$ , $2^{X\\setminus\\{x\\}}$ shows that ( 1.2 ) is best possible for $r\\geq 3$ as well.",
+      "id": "source-result",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  (∀ n : ℕ, 1 ≤ n → ∀ F : Family n, unionDeficitAtLeast F 2 1 → 2 * F.card ≤ 2 ^ n) ∧\n  (∀ n r : ℕ, 1 ≤ n → 2 ≤ r → ∀ x : Fin n,\n    let F := (Finset.univ.erase x).powerset\n    unionDeficitAtLeast F r 1 ∧ 2 * F.card = 2 ^ n)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-6d75e649a228ceeb86311a59ddc71d71c9955708",
+  "reading": {
+    "en": {
+      "contribution": "Complementary pairs give the upper bound. The sharp family consists of every subset of the complement of one fixed point.",
+      "credit": "Erdős, Ko and Rado supplied the complementary-pair bound. Frankl and Wang state the sharpness example and its persistence at higher arities.",
+      "motivation": "This result isolates a step in the finite union family argument so its hypotheses and conclusion can be checked independently.",
+      "statement": "On a nonempty ground set a two-wise union family contains at most half of all subsets. The family of subsets omitting one fixed point attains half and has the union property at every arity of at least two.",
+      "title": "The half-size bound for two-wise union families"
+    },
+    "zh": {
+      "contribution": "互补配对给出上界。固定点的补集的幂集达到该界。",
+      "credit": "Paul Erdős、Chao Ko 与 Richard Rado 给出互补配对上界。Peter Frankl 与 Jian Wang 陈述达到上界的例子及其对更高元数的适用性。",
+      "motivation": "此命题独立列出有限并集族论证中使用的条件和结论，便于核验。",
+      "statement": "非空全集上的二重并集族至多包含一半的子集。省去一个固定点得到的幂集恰好达到一半，且适用于任意至少为二的元数。",
+      "title": "二重并集族的半数大小界"
+    }
+  },
+  "repository": "lean4human/L4H-20261215-013600-8DB7-HalfUnionBoundAndSharpness",
+  "review_scope": {
+    "boundary_cases": "Complementary pairs give the upper bound. The sharp family consists of every subset of the complement of one fixed point.",
+    "correspondence": {
+      "conclusion": "Complementary pairs give the upper bound. The sharp family consists of every subset of the complement of one fixed point.",
+      "correspondence": "Complementary pairs give the upper bound. The sharp family consists of every subset of the complement of one fixed point.",
+      "definitions": "The ground set is the labeled finite set of the indicated size. A family consists of distinct subsets. Degrees count family members containing the point. Choices of members allow repetition.",
+      "hypotheses": "Complementary pairs give the upper bound. The sharp family consists of every subset of the complement of one fixed point.",
+      "reviewer": "site-review-tGyOnwO1_o0DiAFjNSq2Y1t_TUc1QINzLKsDYGEfjoU",
+      "scope": "Section 1, equation (1.2) and the fixed-point-omitting sharpness example, page 1",
+      "source_statement": "Complementary pairs give the upper bound. The sharp family consists of every subset of the complement of one fixed point."
+    },
+    "dependencies": "Mathlib finite sets, products and sums, and real square roots and powers for the Fourier bound.",
+    "domains": "Finite subsets, finite families, natural cardinalities and real scalars where indicated.",
+    "nonvacuity": "The finite domain includes empty families when coverage or nonemptiness is not required. A singleton family or a family of all singletons supplies a finite test in the relevant positive ground-set cases.",
+    "preparer": "site-publication-6d75e649a228ceeb86311a59ddc71d71c9955708",
+    "reviewer": "site-review-tGyOnwO1_o0DiAFjNSq2Y1t_TUc1QINzLKsDYGEfjoU",
+    "source_sha256": "73757fcad5e53c76574553ea5b85f1a3ec55c3bfffb9421ed73d4938b24deee7",
+    "target_digest": "71959a854d758fa32c3eddd24e8ff0ee4d759e0b33cfb077aef9c424e4a864d9"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Paul Erdős",
+      "Chao Ko",
+      "Richard Rado",
+      "Peter Frankl",
+      "Jian Wang"
+    ],
+    "locator": "Section 1, equation (1.2) and the fixed-point-omitting sharpness example, page 1",
+    "path": "README.md",
+    "prior_credit": "Erdős, Ko and Rado supplied the complementary-pair bound. Frankl and Wang state the sharpness example and its persistence at higher arities.",
+    "revision": "6d75e649a228ceeb86311a59ddc71d71c9955708",
+    "sha256": "73757fcad5e53c76574553ea5b85f1a3ec55c3bfffb9421ed73d4938b24deee7"
+  },
+  "source_digest": "73757fcad5e53c76574553ea5b85f1a3ec55c3bfffb9421ed73d4938b24deee7",
+  "sources": {
+    "README.md": {
+      "sha256": "73757fcad5e53c76574553ea5b85f1a3ec55c3bfffb9421ed73d4938b24deee7"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Fintype.Powerset\nimport Mathlib.Algebra.BigOperators.Group.Finset.Basic\nimport Mathlib.Analysis.Real.Sqrt\n\nopen scoped BigOperators\n\nabbrev Family (n : ℕ) := Finset (Finset (Fin n))\n\ndef unionDeficitAtLeast {n : ℕ} (F : Family n) (r d : ℕ) : Prop :=\n  ∀ A : Fin r → Finset (Fin n), (∀ i, A i ∈ F) →\n    ((Finset.univ.biUnion A).card : ℕ) + d ≤ n\n\ndef wishpool_target_prop : Prop :=\n  (∀ n : ℕ, 1 ≤ n → ∀ F : Family n, unionDeficitAtLeast F 2 1 → 2 * F.card ≤ 2 ^ n) ∧\n  (∀ n r : ℕ, 1 ≤ n → 2 ≤ r → ∀ x : Fin n,\n    let F := (Finset.univ.erase x).powerset\n    unionDeficitAtLeast F r 1 ∧ 2 * F.card = 2 ^ n)\n",
+    "state": "preparing",
+    "target_digest": "71959a854d758fa32c3eddd24e8ff0ee4d759e0b33cfb077aef9c424e4a864d9"
+  },
+  "target_id": "proposition"
+}
